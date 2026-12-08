@@ -1,0 +1,1583 @@
+{
+  "version": "2026.1",
+  "updatedAt": "2026-12-08",
+  "domesticDaily": 30,
+  "countries": [
+    {
+      "name": "ავსტრალიის თანამეგობრობა",
+      "flag": "🇦🇺",
+      "currency": "AUD",
+      "dailyFirst30": 80,
+      "dailyAfter30": 50,
+      "hotelLimit": 210
+    },
+    {
+      "name": "ავსტრიის რესპუბლიკა",
+      "flag": "🇦🇹",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ავღანეთის ისლამური რესპუბლიკა",
+      "flag": "🇦🇫",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "აზერბაიჯანის რესპუბლიკა",
+      "flag": "🇦🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ალბანეთის რესპუბლიკა",
+      "flag": "🇦🇱",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ალჟირის სახალხო დემოკრატიული რესპუბლიკა",
+      "flag": "🇩🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ამერიკის შეერთებული შტატები",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "dailyFirst30": 75,
+      "dailyAfter30": 50,
+      "hotelLimit": 240
+    },
+    {
+      "name": "ანგოლის რესპუბლიკა",
+      "flag": "🇦🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ანდორის სამთავრო",
+      "flag": "🇦🇩",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ანტიგუა და ბარბუდა",
+      "flag": "🇦🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "არაბთა გაერთიანებული საამიროები",
+      "flag": "🇦🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "არგენტინის რესპუბლიკა",
+      "flag": "🇦🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ახალი ზელანდია",
+      "flag": "🇳🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ბანგლადეშის სახალხო რესპუბლიკა",
+      "flag": "🇧🇩",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბარბადოსი",
+      "flag": "🇧🇧",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბაჰრეინის სამეფო",
+      "flag": "🇧🇭",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ბაჰამის თანამეგობრობა",
+      "flag": "🇧🇸",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ბელარუსის რესპუბლიკა",
+      "flag": "🇧🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ბელგიის სამეფო",
+      "flag": "🇧🇪",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ბელიზი",
+      "flag": "🇧🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ბენინი",
+      "flag": "🇧🇯",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ბერმუდის კუნძულები",
+      "flag": "🇧🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ბოლივიის მრავალეროვნული სახელმწიფო",
+      "flag": "🇧🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბოსნია და ჰერცოგოვინა",
+      "flag": "🇧🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბოტსვანის რესპუბლიკა",
+      "flag": "🇧🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ბრაზილიის ფედერაციული რესპუბლიკა",
+      "flag": "🇧🇷",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ბრუნეი დარუსალამი",
+      "flag": "🇧🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ბულგარეთის რესპუბლიკა",
+      "flag": "🇧🇬",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ბურკინა-ფასო",
+      "flag": "🇧🇫",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბურუნდის რესპუბლიკა",
+      "flag": "🇧🇮",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ბჰუტანის სამეფო",
+      "flag": "🇧🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "გაბონი",
+      "flag": "🇬🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "გაიანას კოოპერატიული რესპუბლიკა",
+      "flag": "🇬🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "გამბია",
+      "flag": "🇬🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "განა",
+      "flag": "🇬🇭",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "გერმანიის ფედერაციული რესპუბლიკა",
+      "flag": "🇩🇪",
+      "currency": "EUR",
+      "dailyFirst30": 65,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "გვატემალის რესპუბლიკა",
+      "flag": "🇬🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "გვინეა",
+      "flag": "🇬🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "გვინეა-ბისაუ",
+      "flag": "🇬🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "გიბრალტარი",
+      "flag": "🇬🇮",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "გრენადა",
+      "flag": "🇬🇩",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "დანიის სამეფო",
+      "flag": "🇩🇰",
+      "currency": "DKK",
+      "dailyFirst30": 465,
+      "dailyAfter30": 325,
+      "hotelLimit": 1318
+    },
+    {
+      "name": "დიდი ბრიტანეთისა და ჩრდილოეთ ირლანდიის გაერთიანებული სამეფო",
+      "flag": "🇬🇧",
+      "currency": "GBP",
+      "dailyFirst30": 60,
+      "dailyAfter30": 38,
+      "hotelLimit": 180
+    },
+    {
+      "name": "დომინიკის რესპუბლიკა",
+      "flag": "🇩🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "დომინიკის თანამეგობრობა",
+      "flag": "🇩🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ეგვიპტის არაბთა რესპუბლიკა",
+      "flag": "🇪🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ეთიოპიის ფედერაციული დემოკრატიული რესპუბლიკა",
+      "flag": "🇪🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ეკვადორის რესპუბლიკა",
+      "flag": "🇪🇨",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ეკვატორიული გვინეა",
+      "flag": "🇬🇶",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ერაყის რესპუბლიკა",
+      "flag": "🇮🇶",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ერითრეა",
+      "flag": "🇪🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ესვატინის სამეფო",
+      "flag": "🇸🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ესპანეთის სამეფო",
+      "flag": "🇪🇸",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ესტონეთის რესპუბლიკა",
+      "flag": "🇪🇪",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ვანუატუს რესპუბლიკა",
+      "flag": "🇻🇺",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ვენესუელა",
+      "flag": "🇻🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ვიეტნამის სოციალისტური რესპუბლიკა",
+      "flag": "🇻🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ზამბიის რესპუბლიკა",
+      "flag": "🇿🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ზიმბაბვეს რესპუბლიკა",
+      "flag": "🇿🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "თურქეთის რესპუბლიკა",
+      "flag": "🇹🇷",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "თურქმენეთი",
+      "flag": "🇹🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "იამაიკა",
+      "flag": "🇯🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "იაპონია",
+      "flag": "🇯🇵",
+      "currency": "JPY",
+      "dailyFirst30": 9100,
+      "dailyAfter30": 5685,
+      "hotelLimit": 27300
+    },
+    {
+      "name": "იემენის რესპუბლიკა",
+      "flag": "🇾🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ინდოეთის რესპუბლიკა",
+      "flag": "🇮🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ინდონეზიის რესპუბლიკა",
+      "flag": "🇮🇩",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "იორდანიის ჰაშიმიტური სამეფო",
+      "flag": "🇯🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ირანის ისლამური რესპუბლიკა",
+      "flag": "🇮🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ირლანდია",
+      "flag": "🇮🇪",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ისლანდიის რესპუბლიკა",
+      "flag": "🇮🇸",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ისრაელის სახელმწიფო",
+      "flag": "🇮🇱",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "იტალიის რესპუბლიკა",
+      "flag": "🇮🇹",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "კაბო-ვერდე",
+      "flag": "🇨🇻",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კაიმანის კუნძულები",
+      "flag": "🇰🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "კამბოჯის სამეფო",
+      "flag": "🇰🇭",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კამერუნის რესპუბლიკა",
+      "flag": "🇨🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კანადა",
+      "flag": "🇨🇦",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "კატარის სახელმწიფო",
+      "flag": "🇶🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "კენიის რესპუბლიკა",
+      "flag": "🇰🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "კვიპროსის რესპუბლიკა",
+      "flag": "🇨🇾",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "კირიბატის რესპუბლიკა",
+      "flag": "🇰🇮",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კოლუმბიის რესპუბლიკა",
+      "flag": "🇨🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კომორის კუნძულები",
+      "flag": "🇰🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კონგო",
+      "flag": "🇨🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კონგოს დემოკრატიული რესპუბლიკა",
+      "flag": "🇨🇩",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კორეის რესპუბლიკა",
+      "flag": "🇰🇷",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "კორეის სახალხო დემოკრატიული რესპუბლიკა",
+      "flag": "🇰🇵",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "კოსტა-რიკის რესპუბლიკა",
+      "flag": "🇨🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "კოტ დიუვარი",
+      "flag": "🇨🇮",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "კუბის რესპუბლიკა",
+      "flag": "🇨🇺",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლაოსის სახალხო დემოკრატიული რესპუბლიკა",
+      "flag": "🇱🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლატვიის რესპუბლიკა",
+      "flag": "🇱🇻",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ლესოტოს სამეფო",
+      "flag": "🇱🇸",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლიბანის რესპუბლიკა",
+      "flag": "🇱🇧",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლიბერია",
+      "flag": "🇱🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლიბია",
+      "flag": "🇱🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ლიეტუვას რესპუბლიკა",
+      "flag": "🇱🇹",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ლიხტენშტაინის სამთავრო",
+      "flag": "🇱🇮",
+      "currency": "CHF",
+      "dailyFirst30": 60,
+      "dailyAfter30": 37,
+      "hotelLimit": 138
+    },
+    {
+      "name": "ლუქსემბურგის დიდი საჰერცოგო",
+      "flag": "🇱🇺",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "მადაგასკარის რესპუბლიკა",
+      "flag": "🇲🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მავრიკის რესპუბლიკა",
+      "flag": "🇲🇺",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მავრიტანიის ისლამური რესპუბლიკა",
+      "flag": "🇲🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მაკაო",
+      "flag": "🇲🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მალავის რესპუბლიკა",
+      "flag": "🇲🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მალაიზია",
+      "flag": "🇲🇾",
+      "currency": "MYR",
+      "dailyFirst30": 160,
+      "dailyAfter30": 100,
+      "hotelLimit": 420
+    },
+    {
+      "name": "მალდივების რესპუბლიკა",
+      "flag": "🇲🇻",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მალი",
+      "flag": "🇲🇱",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მალტის რესპუბლიკა",
+      "flag": "🇲🇹",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "მაროკოს სამეფო",
+      "flag": "🇲🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მარშალის კუნძულების რესპუბლიკა",
+      "flag": "🇲🇭",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მექსიკის შეერთებული შტატები",
+      "flag": "🇲🇽",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "მიანმა",
+      "flag": "🇲🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მიკრონეზიის ფედერაციული შტატები",
+      "flag": "🇫🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მოზამბიკის რესპუბლიკა",
+      "flag": "🇲🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "მოლდოვას რესპუბლიკა",
+      "flag": "🇲🇩",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "მონაკოს სამთავრო",
+      "flag": "🇲🇨",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "მონტენეგრო",
+      "flag": "🇲🇪",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "მონღოლეთი",
+      "flag": "🇲🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნამიბიის რესპუბლიკა",
+      "flag": "🇳🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნაურუს რესპუბლიკა",
+      "flag": "🇳🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნეპალის ფედერაციული დემოკრატიული რესპუბლიკა",
+      "flag": "🇳🇵",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნიგერი",
+      "flag": "🇳🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნიგერია",
+      "flag": "🇳🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ნიდერლანდების სამეფო",
+      "flag": "🇳🇱",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ნიკარაგუა",
+      "flag": "🇳🇮",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ნორვეგიის სამეფო",
+      "flag": "🇳🇴",
+      "currency": "NOK",
+      "dailyFirst30": 680,
+      "dailyAfter30": 400,
+      "hotelLimit": 1800
+    },
+    {
+      "name": "ომანის სასულთნო",
+      "flag": "🇴🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "პაკისტანის ისლამური რესპუბლიკა",
+      "flag": "🇵🇰",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "პალაუს რესპუბლიკა",
+      "flag": "🇵🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "პანამის რესპუბლიკა",
+      "flag": "🇵🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "პაპუა ახალი გვინეის დამოუკიდებელი სახელმწიფო",
+      "flag": "🇵🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "პარაგვაის რესპუბლიკა",
+      "flag": "🇵🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "პერუს რესპუბლიკა",
+      "flag": "🇵🇪",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "პოლონეთის რესპუბლიკა",
+      "flag": "🇵🇱",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "პორტუგალიის რესპუბლიკა",
+      "flag": "🇵🇹",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "პუერტო-რიკო",
+      "flag": "🇵🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "რუანდის რესპუბლიკა",
+      "flag": "🇷🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "რუმინეთი",
+      "flag": "🇷🇴",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "რუსეთის ფედერაცია",
+      "flag": "🇷🇺",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 180
+    },
+    {
+      "name": "საბერძნეთის რესპუბლიკა",
+      "flag": "🇬🇷",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "სალვადორის რესპუბლიკა",
+      "flag": "🇸🇻",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სამოის დამოუკიდებელი სახელმწიფო",
+      "flag": "🇼🇸",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სამხრეთ აფრიკის რესპუბლიკა",
+      "flag": "🇿🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 29,
+      "hotelLimit": 60
+    },
+    {
+      "name": "სან-მარინოს რესპუბლიკა",
+      "flag": "🇸🇲",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "სან-ტომე და პრინსიპის დემოკრატიული რესპუბლიკა",
+      "flag": "🇸🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "საუდის არაბეთის სამეფო",
+      "flag": "🇸🇦",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "საფრანგეთის რესპუბლიკა",
+      "flag": "🇫🇷",
+      "currency": "EUR",
+      "dailyFirst30": 65,
+      "dailyAfter30": 44,
+      "hotelLimit": 176
+    },
+    {
+      "name": "საფრანგეთის ზღვისიქითა ტერიტორიები",
+      "flag": "🇫🇷",
+      "currency": "EUR",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "სეიშელის რესპუბლიკა",
+      "flag": "🇸🇨",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "სენეგალი",
+      "flag": "🇸🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სენტ-ვინსენტი და გრენადინები",
+      "flag": "🇻🇨",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სენტ-ლუსია",
+      "flag": "🇱🇨",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "სერბეთის რესპუბლიკა",
+      "flag": "🇷🇸",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "სიერა-ლეონე",
+      "flag": "🇸🇱",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სინგაპურის რესპუბლიკა",
+      "flag": "🇸🇬",
+      "currency": "SGD",
+      "dailyFirst30": 100,
+      "dailyAfter30": 65,
+      "hotelLimit": 327
+    },
+    {
+      "name": "სირია",
+      "flag": "🇸🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სლოვაკეთის რესპუბლიკა",
+      "flag": "🇸🇰",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "სლოვენიის რესპუბლიკა",
+      "flag": "🇸🇮",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სოლომონის კუნძულები",
+      "flag": "🇸🇧",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სომალის ფედერაციული რესპუბლიკა",
+      "flag": "🇸🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "სომხეთის რესპუბლიკა",
+      "flag": "🇦🇲",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "სუდანის რესპუბლიკა",
+      "flag": "🇸🇩",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "სურინამის რესპუბლიკა",
+      "flag": "🇸🇷",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ტაივანი",
+      "flag": "🇹🇼",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ტაილანდის სამეფო",
+      "flag": "🇹🇭",
+      "currency": "USD",
+      "dailyFirst30": 60,
+      "dailyAfter30": 40,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ტანზანიის გაერთიანებული რესპუბლიკა",
+      "flag": "🇹🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტაჯიკეთის რესპუბლიკა",
+      "flag": "🇹🇯",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტიმორ-ლესტეს დემოკრატიული რესპუბლიკა",
+      "flag": "🇹🇱",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტოგო",
+      "flag": "🇹🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტონგის სამეფო",
+      "flag": "🇹🇴",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტრინიდადი და ტობაგოს რესპუბლიკა",
+      "flag": "🇹🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ტუვალუ",
+      "flag": "🇹🇻",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ტუნისის რესპუბლიკა",
+      "flag": "🇹🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "უგანდის რესპუბლიკა",
+      "flag": "🇺🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "უზბეკეთის რესპუბლიკა",
+      "flag": "🇺🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "უკრაინა",
+      "flag": "🇺🇦",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 180
+    },
+    {
+      "name": "უნგრეთი",
+      "flag": "🇭🇺",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ურუგვაის აღმოსავლური რესპუბლიკა",
+      "flag": "🇺🇾",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ფილიპინების რესპუბლიკა",
+      "flag": "🇵🇭",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ფინეთის რესპუბლიკა",
+      "flag": "🇫🇮",
+      "currency": "EUR",
+      "dailyFirst30": 75,
+      "dailyAfter30": 45,
+      "hotelLimit": 200
+    },
+    {
+      "name": "ფიჯის რესპუბლიკა",
+      "flag": "🇫🇯",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ქუვეითის სახელმწიფო",
+      "flag": "🇰🇼",
+      "currency": "KWD",
+      "dailyFirst30": 15,
+      "dailyAfter30": 9,
+      "hotelLimit": 45
+    },
+    {
+      "name": "ყაზახეთის რესპუბლიკა",
+      "flag": "🇰🇿",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ყირგიზეთის რესპუბლიკა",
+      "flag": "🇰🇬",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "შვედეთის სამეფო",
+      "flag": "🇸🇪",
+      "currency": "SEK",
+      "dailyFirst30": 680,
+      "dailyAfter30": 400,
+      "hotelLimit": 1816
+    },
+    {
+      "name": "შვეიცარიის კონფედერაცია",
+      "flag": "🇨🇭",
+      "currency": "CHF",
+      "dailyFirst30": 74,
+      "dailyAfter30": 46,
+      "hotelLimit": 220
+    },
+    {
+      "name": "შრი-ლანკის დემოკრატიული სოციალისტური რესპუბლიკა",
+      "flag": "🇱🇰",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ჩადის რესპუბლიკა",
+      "flag": "🇹🇩",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ჩეხეთის რესპუბლიკა",
+      "flag": "🇨🇿",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ჩილეს რესპუბლიკა",
+      "flag": "🇨🇱",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 120
+    },
+    {
+      "name": "ჩინეთის სახალხო რესპუბლიკა",
+      "flag": "🇨🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 150
+    },
+    {
+      "name": "ჩრდილოეთ მაკედონიის რესპუბლიკა",
+      "flag": "🇲🇰",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 140
+    },
+    {
+      "name": "ცენტრალური აფრიკის რესპუბლიკა",
+      "flag": "🇨🇫",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ხორვატიის რესპუბლიკა",
+      "flag": "🇭🇷",
+      "currency": "EUR",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 180
+    },
+    {
+      "name": "ჯიბუტის რესპუბლიკა",
+      "flag": "🇩🇯",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ჰაიტის რესპუბლიკა",
+      "flag": "🇭🇹",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    },
+    {
+      "name": "ჰონდურასის რესპუბლიკა",
+      "flag": "🇭🇳",
+      "currency": "USD",
+      "dailyFirst30": 45,
+      "dailyAfter30": 30,
+      "hotelLimit": 100
+    }
+  ]
+}
