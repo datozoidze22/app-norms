@@ -289,7 +289,7 @@
       "currency": "EUR",
       "dailyFirst30": 65,
       "dailyAfter30": 40,
-      "hotelLimit": 180
+      "hotelLimit": 500
     },
     {
       "name": "გვატემალის რესპუბლიკა",
