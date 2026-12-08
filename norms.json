@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
   "updatedAt": "2026-12-08",
-  "domesticDaily": 50,
+  "domesticDaily": 30,
   "countries": [
     {
       "name": "ავსტრალიის თანამეგობრობა",
@@ -289,7 +289,7 @@
       "currency": "EUR",
       "dailyFirst30": 65,
       "dailyAfter30": 40,
-      "hotelLimit": 500
+      "hotelLimit": 180
     },
     {
       "name": "გვატემალის რესპუბლიკა",
