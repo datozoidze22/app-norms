@@ -1,9 +1,9 @@
 {
-  "version": 3,
+  "version": 4,
   "payerInfoUrl": "https://eservices.rs.ge/PayerInfo.aspx",
   "lookbackMonths": 13,
-  "maxRowsTarget": "300",
-  "stepTimeoutSec": 18,
+  "maxRowsTarget": 300,
+  "stepTimeoutSec": 20,
   "dedupMode": "latest",
   "annualThreshold": 500000,
   "lowRate": 0.01,
@@ -12,8 +12,11 @@
   "periodTypeMatch": "ყოველთვიური",
   "selectors": {
     "payerInfoMenu": "#ctl00_divPayerInfo",
-    "declGroupSelector": ".GroupName",
-    "declGroupMatch": "დეკლარაციები",
+    "menuContainer": "#ctl00_ContentPlaceHolder1_menuContainer",
+    "declMenuButton": "#ctl00_ContentPlaceHolder1_TabButton2",
+    "declMenuItem": "#ctl00_ContentPlaceHolder1_li2",
+    "declMenuMatch": "დეკლარაციები",
+    "payerCatsSelector": ".payerInfoCats",
     "declTab": "#tabDecl",
     "declTabActiveClass": "tab_active",
     "declPanel": "#rsTabsPanel_tabPnlDecl",
@@ -22,8 +25,6 @@
     "refreshBtn": ".rsDateRefresh",
     "maxRowsSelect": "select.rsGridMaxRows",
     "grid": "table.rsGrid"
-    "payerHeadingSelector": ".payerInfoHeading",
-    "ignoreContainers": "#ModulesPanel, #Export1, .rsGridExportOptions",
   },
   "headers": {
     "doc": ["დოკუმენტ"],
@@ -47,6 +48,8 @@
   "messages": {
     "loginHint": "შედით RS.ge-ზე (მომხმარებელი, პაროლი, SMS) — დანარჩენი ავტომატურად შესრულდება",
     "blockerTitle": "RS.ge-ზე საჭიროა თქვენი ქმედება",
-    "blockerBody": "RS.ge ზოგჯერ ითხოვს სავალდებულო შეტყობინების გახსნას, პირადი მონაცემების განახლებას ან დადასტურებას — ეს აპლიკაციის ხარვეზი არ არის.\n\nდააჭირეთ „საიტის ჩვენება“, შეასრულეთ მოთხოვნილი ნაბიჯი და შემდეგ დააჭირეთ „გაგრძელება“-ს."
+    "blockerBody": "RS.ge ზოგჯერ ითხოვს სავალდებულო შეტყობინების გახსნას, პირადი მონაცემების განახლებას ან დადასტურებას — ეს აპლიკაციის ხარვეზი არ არის.\n\nდააჭირეთ „საიტის ჩვენება“, შეასრულეთ მოთხოვნილი ნაბიჯი და შემდეგ გააგრძელეთ.",
+    "timeoutTitle": "დეკლარაციების ცხრილი ავტომატურად ვერ გაიხსნა",
+    "timeoutBody": "სავარაუდოდ, RS.ge-ს გვერდი ნელა ჩაიტვირთა ან სექციის სტრუქტურა დროებით განსხვავდება.\n\nდააჭირეთ „საიტის ჩვენება“ — თუ „დეკლარაციები“-ს ხელით გახსნით, აპლიკაცია თვითონ წაიკითხავს მონაცემებს."
   }
 }
