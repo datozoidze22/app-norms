@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "payerInfoUrl": "https://eservices.rs.ge/PayerInfo.aspx",
   "lookbackMonths": 13,
   "maxRowsTarget": 300,
@@ -25,6 +25,8 @@
     "refreshBtn": ".rsDateRefresh",
     "maxRowsSelect": "select.rsGridMaxRows",
     "grid": "table.rsGrid"
+    "datePicker": "#rsDP_dpDate",
+    "dateExpand": ".rsDateExpand",
   },
   "headers": {
     "doc": ["დოკუმენტ"],
