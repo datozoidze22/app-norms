@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "payerInfoUrl": "https://eservices.rs.ge/PayerInfo.aspx",
+  "lookbackMonths": 13,
+  "maxRowsTarget": "300",
+  "stepTimeoutSec": 18,
+  "dedupMode": "latest",
+  "annualThreshold": 500000,
+  "lowRate": 0.01,
+  "highRate": 0.03,
+  "declarationMatch": "მცირე ბიზნესის საშემოსავლოს ყოველთვიური დეკლარაცია",
+  "periodTypeMatch": "ყოველთვიური",
+  "selectors": {
+    "payerInfoMenu": "#ctl00_divPayerInfo",
+    "declTab": "#tabDecl",
+    "declTabActiveClass": "tab_active",
+    "declPanel": "#rsTabsPanel_tabPnlDecl",
+    "monthSelect": "select.rsDateMonth",
+    "yearSelect": "select.rsDateYear",
+    "refreshBtn": ".rsDateRefresh",
+    "maxRowsSelect": "select.rsGridMaxRows",
+    "grid": "table.rsGrid"
+  },
+  "headers": {
+    "doc": ["დოკუმენტ"],
+    "date": ["თარიღ"],
+    "period": ["პერიოდ"],
+    "kind": ["დეკლარაციის სახ"],
+    "submit": ["წარდგენ"],
+    "periodType": ["პერიოდის ტიპ"],
+    "accrual": ["დარიცხვ"],
+    "reduction": ["შემცირებ"],
+    "declName": ["დეკლარაცია"]
+  },
+  "blockerWords": [
+    "სავალდებულო",
+    "წასაკითხი",
+    "გთხოვთ გაეცნოთ",
+    "პირადი მონაცემ",
+    "დაადასტურეთ",
+    "შეტყობინება"
+  ],
+  "messages": {
+    "loginHint": "შედით RS.ge-ზე (მომხმარებელი, პაროლი, SMS) — დანარჩენი ავტომატურად შესრულდება",
+    "blockerTitle": "RS.ge-ზე საჭიროა თქვენი ქმედება",
+    "blockerBody": "RS.ge ზოგჯერ ითხოვს სავალდებულო შეტყობინების გახსნას, პირადი მონაცემების განახლებას ან დადასტურებას — ეს აპლიკაციის ხარვეზი არ არის.\n\nდააჭირეთ „საიტის ჩვენება“, შეასრულეთ მოთხოვნილი ნაბიჯი და შემდეგ დააჭირეთ „გაგრძელება“-ს."
+  }
+}
