@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "payerInfoUrl": "https://eservices.rs.ge/PayerInfo.aspx",
   "lookbackMonths": 13,
   "maxRowsTarget": "300",
@@ -12,6 +12,8 @@
   "periodTypeMatch": "ყოველთვიური",
   "selectors": {
     "payerInfoMenu": "#ctl00_divPayerInfo",
+    "declGroupSelector": ".GroupName",
+    "declGroupMatch": "დეკლარაციები",
     "declTab": "#tabDecl",
     "declTabActiveClass": "tab_active",
     "declPanel": "#rsTabsPanel_tabPnlDecl",
@@ -33,12 +35,12 @@
     "declName": ["დეკლარაცია"]
   },
   "blockerWords": [
+    "ყურადღება",
     "სავალდებულო",
     "წასაკითხი",
     "გთხოვთ გაეცნოთ",
     "პირადი მონაცემ",
-    "დაადასტურეთ",
-    "შეტყობინება"
+    "დაადასტურეთ"
   ],
   "messages": {
     "loginHint": "შედით RS.ge-ზე (მომხმარებელი, პაროლი, SMS) — დანარჩენი ავტომატურად შესრულდება",
